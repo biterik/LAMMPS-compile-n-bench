@@ -7,25 +7,25 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-06T11:56:30Z",
-  "date": "2026-12-06",
+  "collected_at": "2026-12-07T13:29:38Z",
+  "date": "2026-12-07",
   "derived": {
-    "clones_last_30d": 275,
+    "clones_last_30d": 267,
     "clones_last_7d": 44,
     "downloads_gained_30d": 0,
     "downloads_total": 0,
     "funnel_30d": {
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 174,
+      "unique_cloners": 173,
       "unique_visitors": 4
     },
-    "history_days": 140,
+    "history_days": 141,
     "per_30d": {
-      "clones": 200.5,
+      "clones": 202.5,
       "downloads_gained": 0.0,
       "stars_gained": 0.2,
-      "unique_cloners": 133.8,
+      "unique_cloners": 135.2,
       "unique_visitors": 4.5,
       "views": 7.3
     },
@@ -40,35 +40,35 @@
     "stars_gained_7d": 0,
     "stars_now": 1,
     "totals": {
-      "clones": 929,
+      "clones": 945,
       "downloads_gained": 0,
       "stars_gained": 1,
-      "unique_cloners": 620,
+      "unique_cloners": 631,
       "unique_visitors": 21,
       "views": 34
     },
-    "tracking_days": 139,
+    "tracking_days": 140,
     "tracking_since": "2026-07-21",
     "views_last_30d": 4,
     "views_last_7d": 1,
     "views_prev_7d": 1,
     "windows": {
       "30d": {
-        "clones": 275,
+        "clones": 267,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 4,
         "views": 4
       },
       "365d": {
-        "clones": 929,
+        "clones": 945,
         "downloads_gained": 0,
         "stars_gained": 1,
         "unique_visitors": 21,
         "views": 34
       },
       "90d": {
-        "clones": 743,
+        "clones": 758,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 14,
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 0,
-    "pushed_at": "2026-12-05T11:58:59Z",
-    "size_kb": 458
+    "pushed_at": "2026-12-06T11:56:34Z",
+    "size_kb": 461
   },
   "popularity": {
     "forks": 0,
@@ -97,10 +97,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-11-22": {
-        "count": 2,
-        "uniques": 2
-      },
       "2026-11-23": {
         "count": 24,
         "uniques": 13
@@ -152,6 +148,10 @@
       "2026-12-05": {
         "count": 2,
         "uniques": 2
+      },
+      "2026-12-06": {
+        "count": 16,
+        "uniques": 11
       }
     },
     "paths": [
@@ -169,10 +169,6 @@
       }
     ],
     "views": {
-      "2026-11-22": {
-        "count": 0,
-        "uniques": 0
-      },
       "2026-11-23": {
         "count": 0,
         "uniques": 0
@@ -222,6 +218,10 @@
         "uniques": 0
       },
       "2026-12-05": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-06": {
         "count": 0,
         "uniques": 0
       }
